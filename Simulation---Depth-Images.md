@@ -1,5 +1,3 @@
-## Depth image expriments
-
 Basic Blender scene rendered as depth image:
 
 ![image0001](https://user-images.githubusercontent.com/1451819/34768949-935549ce-f5fc-11e7-9dae-d2632d6e6763.png)

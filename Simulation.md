@@ -1,1 +1,17 @@
-Index page
+# Useful resources
+
+* [31 brilliant Blender tutorials (assorted tutorials)](https://www.creativebloq.com/3d-tips/blender-tutorials-1232739)
+* [Character Creation in Blender Part 7: Rigging](https://youtu.be/hQNp-XOLwlI)
+* [Rendering depth images](https://blender.stackexchange.com/questions/33293/z-buffer-output-from-blender-as-file#33297)
+
+## Cloth simulation 
+
+* [Blender Cloth parameters explained (visually)](https://www.youtube.com/watch?v=k4czh0x31xk)
+* [Blender 2.7 Tutorial #55 : Cloth Simulation by BornCG](https://www.youtube.com/watch?v=lBLTXxS_OuQ )
+* [How to Make Towels - Blender Tutorial by Blender Guru](https://www.youtube.com/watch?v=PEpsN1-W-Qw)
+
+## MORSE
+
+- https://github.com/morse-simulator/morse
+- https://www.openrobots.org/wiki/morse
+

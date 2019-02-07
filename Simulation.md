@@ -10,6 +10,12 @@
 * [Blender 2.7 Tutorial #55 : Cloth Simulation by BornCG](https://www.youtube.com/watch?v=lBLTXxS_OuQ )
 * [How to Make Towels - Blender Tutorial by Blender Guru](https://www.youtube.com/watch?v=PEpsN1-W-Qw)
 
+### Useful resources for modeling wrinkles
+
+* [14 Awesome modelling hacks in Blender](https://youtu.be/UwgDXP9lG_I)  (11:55 to 13:42) [Thanks @JuanFdelArco!]
+* [Modeling crumpled paper texture in cycles](https://blender.stackexchange.com/questions/77649/crumpled-paper-cycles-texture)
+
+
 ## MORSE
 
 - https://github.com/morse-simulator/morse

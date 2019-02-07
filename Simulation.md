@@ -3,6 +3,7 @@
 * [31 brilliant Blender tutorials (assorted tutorials)](https://www.creativebloq.com/3d-tips/blender-tutorials-1232739)
 * [Character Creation in Blender Part 7: Rigging](https://youtu.be/hQNp-XOLwlI)
 * [Rendering depth images](https://blender.stackexchange.com/questions/33293/z-buffer-output-from-blender-as-file#33297)
+* [UV Mapping](https://www.youtube.com/watch?v=f2-FfB9kRmE)
 
 ## Cloth simulation 
 
@@ -10,7 +11,7 @@
 * [Blender 2.7 Tutorial #55 : Cloth Simulation by BornCG](https://www.youtube.com/watch?v=lBLTXxS_OuQ )
 * [How to Make Towels - Blender Tutorial by Blender Guru](https://www.youtube.com/watch?v=PEpsN1-W-Qw)
 
-### Useful resources for modeling wrinkles
+## Useful resources for modelling wrinkles
 
 * [14 Awesome modelling hacks in Blender](https://youtu.be/UwgDXP9lG_I)  (11:55 to 13:42) [Thanks @JuanFdelArco!]
 * [Modeling crumpled paper texture in cycles](https://blender.stackexchange.com/questions/77649/crumpled-paper-cycles-texture)

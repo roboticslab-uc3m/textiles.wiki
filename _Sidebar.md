@@ -1,3 +1,3 @@
 * [Simulation](simulation)
-  * [Review of simulators](Simulating-garments:-a-review)
+  * [Review of simulators](https://github.com/roboticslab-uc3m/textiles/wiki/Simulating-garments:-a-review)
   * [Generation of Depth Images in Blender](Simulation---Depth-Images)

@@ -12,12 +12,19 @@
 * [How to Make Towels - Blender Tutorial by Blender Guru](https://www.youtube.com/watch?v=PEpsN1-W-Qw)
 * [Moving cloth while simulating (with pinning)](https://www.youtube.com/watch?v=2l-C_zeMuGI)
 
-## Useful resources for modelling wrinkles
+## Modelling cloth and wrinkles
 
 * [14 Awesome modelling hacks in Blender](https://youtu.be/UwgDXP9lG_I)  (11:55 to 13:42) [Thanks @JuanFdelArco!]
 * [Modeling crumpled paper texture in cycles](https://blender.stackexchange.com/questions/77649/crumpled-paper-cycles-texture)
 * [Modeling-cloth addon for Blender](https://github.com/the3dadvantage/Modeling-Cloth) - Video demonstration here: https://www.youtube.com/watch?v=yHGz7nEI23E
 
+## Cool videos showing features
+* [Robust cloth object and self-collision handling - Luca Rood](https://vimeo.com/200206460)
+* [Wrinkling Test On Highly Inelastic Cloth - Mass-Spring Model Improvements - Luca Rood](https://vimeo.com/193932796)
+* [Comparison of cloth mass-spring models under various conditions](https://vimeo.com/195654072)
+
+## Sewing patterns
+* [Sewing technique for cosplay](https://twitter.com/amiedoubleD/status/1088306476165357568?s=19)
 
 ## MORSE
 

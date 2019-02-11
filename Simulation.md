@@ -15,6 +15,7 @@
 
 * [14 Awesome modelling hacks in Blender](https://youtu.be/UwgDXP9lG_I)  (11:55 to 13:42) [Thanks @JuanFdelArco!]
 * [Modeling crumpled paper texture in cycles](https://blender.stackexchange.com/questions/77649/crumpled-paper-cycles-texture)
+* [Modeling-cloth addon for Blender](https://github.com/the3dadvantage/Modeling-Cloth) - Video demonstration here: https://www.youtube.com/watch?v=yHGz7nEI23E
 
 
 ## MORSE

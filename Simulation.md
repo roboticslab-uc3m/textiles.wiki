@@ -10,6 +10,7 @@
 * [Blender Cloth parameters explained (visually)](https://www.youtube.com/watch?v=k4czh0x31xk)
 * [Blender 2.7 Tutorial #55 : Cloth Simulation by BornCG](https://www.youtube.com/watch?v=lBLTXxS_OuQ )
 * [How to Make Towels - Blender Tutorial by Blender Guru](https://www.youtube.com/watch?v=PEpsN1-W-Qw)
+* [Moving cloth with simulating (with pinning)](https://www.youtube.com/watch?v=2l-C_zeMuGI)
 
 ## Useful resources for modelling wrinkles
 

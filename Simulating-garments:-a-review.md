@@ -26,3 +26,6 @@
 | [Unreal Engine](https://unrealengine.com) |  Propietary |  Unreal Engine 4 uses the PhysX 3.3 physics engine. Cloth articles can be created from meshes using the GUI of the SDK. |
 | [Vega FEM](http://run.usc.edu/vega)  | 3-clause BSD license   | C/C++ library. Supports cloth but only doc in a user manual with 59 pages. Lacks examples.  |
 | [Blender (software)](https://www.blender.org/) |  Free and Open Source |  Mainly though GUI, but Blender has Python API also. |
+
+## Other engines
+* https://www.marvelousdesigner.com/product/features

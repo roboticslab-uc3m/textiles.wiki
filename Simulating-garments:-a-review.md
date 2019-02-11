@@ -1,5 +1,3 @@
-# Simulating garments: a review
-
 * Soft-body dynamics: https://en.wikipedia.org/wiki/Soft-body_dynamics
 "many real-time cloth simulators (notably PhysX, Havok Cloth, and Maya nCloth) use position based dynamics (PBD)"
 

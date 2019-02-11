@@ -1,3 +1,7 @@
+## Resources
+More info: [How to make rig that reacts to gravity or seem to behave physically correct?](https://blender.stackexchange.com/questions/41235/how-to-make-rig-that-reacts-to-gravity-or-seem-to-behave-physically-correct)
+
+## Procedure
 From [textiles#58](https://github.com/roboticslab-uc3m/textiles/issues/58#issuecomment-358286067):
 
 After learning how to rig and pose a mesh using bones with this little guy:
